@@ -269,7 +269,7 @@ export default function Home() {
               </p>
             </div>
 
-            {/* Strategic Compute & Capital Exposure */}
+            {/* Compute & Storage Capital Deployment */}
             <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-8 hover:border-amber-400/20 transition-colors flex flex-col">
               <div className="flex items-start justify-between mb-6">
                 <span className="text-xs font-medium px-2.5 py-1 rounded-full bg-zinc-700 text-zinc-300">
@@ -277,7 +277,7 @@ export default function Home() {
                 </span>
                 <span className="text-zinc-600 text-xs">Principal-Led</span>
               </div>
-              <h3 className="font-bold text-zinc-100 text-xl mb-3">Strategic Compute &amp; Capital Exposure</h3>
+              <h3 className="font-bold text-zinc-100 text-xl mb-3">Compute &amp; Storage Capital Deployment</h3>
               <p className="text-zinc-400 text-sm leading-relaxed mb-4 flex-1">
                 Private investment, SPV, and AI-infrastructure-adjacent capital activity coordinated through
                 ORM&apos;s principal-led structure. Focused on early-stage positioning, infrastructure adjacency,
