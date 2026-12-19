@@ -1,13 +1,16 @@
  "use client";
 
 import { useState } from "react";
+import { PlatformsSection, ProjectsSection } from "./ventures";
 
 export default function Home() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navLinks = [
     { href: "#about", label: "About" },
+    { href: "#workstreams", label: "Workstreams" },
     { href: "#platforms", label: "Platforms" },
+    { href: "#projects", label: "Projects" },
     { href: "#contact", label: "Contact" },
   ];
 
@@ -22,7 +25,7 @@ export default function Home() {
             </div>
             <span className="font-semibold text-zinc-100 tracking-tight">Oak Ridge Management</span>
           </div>
-          <div className="hidden md:flex items-center gap-8 text-sm text-zinc-400">
+          <div className="hidden lg:flex items-center gap-8 text-sm text-zinc-400">
             {navLinks.map((link) => (
               <a key={link.href} href={link.href} className="hover:text-amber-400 transition-colors">
                 {link.label}
@@ -38,7 +41,7 @@ export default function Home() {
             </a>
             <button
               type="button"
-              className="md:hidden inline-flex items-center justify-center rounded border border-zinc-800 px-3 py-2 text-zinc-300 transition-colors hover:border-zinc-600 hover:text-zinc-100"
+              className="lg:hidden inline-flex items-center justify-center rounded border border-zinc-800 px-3 py-2 text-zinc-300 transition-colors hover:border-zinc-600 hover:text-zinc-100"
               aria-expanded={mobileMenuOpen}
               aria-controls="mobile-nav"
               aria-label={mobileMenuOpen ? "Close navigation" : "Open navigation"}
@@ -51,7 +54,7 @@ export default function Home() {
           </div>
         </div>
         {mobileMenuOpen && (
-          <div id="mobile-nav" className="border-t border-zinc-800/70 bg-zinc-950 md:hidden">
+          <div id="mobile-nav" className="border-t border-zinc-800/70 bg-zinc-950 lg:hidden">
             <div className="mx-auto max-w-7xl px-6 py-3">
               <div className="flex flex-col gap-1 text-sm text-zinc-300">
                 {navLinks.map((link) => (
@@ -123,7 +126,7 @@ export default function Home() {
       </section>
 
       {/* ABOUT */}
-      <section id="about" className="py-24 px-6 border-t border-zinc-800/50">
+      <section id="about" className="scroll-mt-20 py-24 px-6 border-t border-zinc-800/50">
         <div className="mx-auto max-w-7xl">
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <div>
@@ -186,12 +189,12 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ACTIVE PLATFORMS & WORKSTREAMS */}
-      <section id="platforms" className="py-24 px-6 border-t border-zinc-800/50 bg-zinc-900/30">
+      {/* AFFILIATIONS & WORKSTREAMS */}
+      <section id="workstreams" className="scroll-mt-20 py-24 px-6 border-t border-zinc-800/50 bg-zinc-900/30">
         <div className="mx-auto max-w-7xl">
           <div className="mb-16">
             <p className="text-amber-400 text-sm font-semibold tracking-widest uppercase mb-4">
-              Active Platforms &amp; Workstreams
+              Affiliations &amp; Workstreams
             </p>
             <h2 className="text-4xl md:text-5xl font-black text-zinc-50 tracking-tight max-w-2xl">
               Coordinated Through ORM
@@ -310,6 +313,12 @@ export default function Home() {
         </div>
       </section>
 
+      {/* PLATFORMS */}
+      <PlatformsSection />
+
+      {/* PROJECTS */}
+      <ProjectsSection />
+
       {/* MARKET CONTEXT QUOTE */}
       <section className="py-20 px-6 border-t border-zinc-800/50 bg-zinc-950">
         <div className="mx-auto max-w-4xl text-center">
@@ -329,7 +338,7 @@ export default function Home() {
       </section>
 
       {/* CONTACT */}
-      <section id="contact" className="py-24 px-6 border-t border-zinc-800/50">
+      <section id="contact" className="scroll-mt-20 py-24 px-6 border-t border-zinc-800/50">
         <div className="mx-auto max-w-7xl">
           <div className="max-w-2xl mx-auto text-center">
             <p className="text-amber-400 text-sm font-semibold tracking-widest uppercase mb-4">Contact</p>
