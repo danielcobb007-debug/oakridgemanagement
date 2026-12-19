@@ -33,8 +33,8 @@ const projects: Project[] = [
     stage: "In development",
     thesis: "Underwriting what gets promised against what gets delivered.",
     body: [
-      "Compute and power operators publicly commit to capacity long before it exists. Capacity Ledger records those commitments from public operator disclosure and follows what is later reported as delivered.",
-      "Kept over time, that record becomes a set of base rates: how often commitments are realized, and under what conditions. Those base rates can inform underwriting, siting and capital decisions.",
+      "Compute and power operators publicly commit to capacity long before it exists. ORM is building Capacity Ledger to record those commitments from operators\u2019 own public disclosures, and to follow what they later report as delivered.",
+      "Kept over time, that record is meant to become a set of base rates: how often commitments are realized, and under what conditions. Those base rates could then inform underwriting, siting and capital decisions.",
     ],
     framework: [
       { name: "Record", detail: "Public commitments by operators, captured from their own disclosures." },
@@ -49,13 +49,12 @@ const projects: Project[] = [
     stage: "In development",
     thesis: "An AI operating layer for a multi-entity holding company.",
     body: [
-      "A set of coordinated AI agents for procurement, deals, finance and projects, working from one shared knowledge base across ORM and its affiliated platforms.",
-      "The first agent in development handles procurement.",
+      "ORM is building a set of coordinated AI agents to support work across ORM and its affiliated platforms.",
+      "Procurement is being built and tested first. Agents for deals, finance and projects are planned.",
     ],
     framework: [
-      { name: "Knowledge base", detail: "One shared record across entities." },
-      { name: "Agents", detail: "Procurement first, then deals, finance and projects." },
-      { name: "Reuse", detail: "Built to serve more than one entity." },
+      { name: "Agents", detail: "Procurement first, then deals, finance and projects as planned next steps." },
+      { name: "Reuse", detail: "Designed to serve more than one entity." },
     ],
   },
 ];
@@ -67,7 +66,7 @@ const platforms: Platform[] = [
     stage: "Building",
     thesis: "A second set of eyes on employee benefits decisions.",
     problem:
-      "Benefits decisions come with complex contracts, competing proposals and financial tradeoffs that are easy to miss. Brokers and employers rarely have time to test the assumptions before they commit to another year of coverage.",
+      "Benefits decisions involve complex contracts, competing proposals and financial tradeoffs that are easy to overlook. Brokers and employers often have limited time to challenge assumptions before committing to another year of coverage.",
     howItWorks: [
       { name: "Review", detail: "Examine the proposals, contracts and supporting documents." },
       { name: "Compare", detail: "Find the differences in cost, coverage and financial exposure." },
@@ -136,7 +135,7 @@ export function PlatformsSection() {
             >
               <div className="flex flex-wrap items-center gap-3 mb-6">
                 <StageBadge stage={p.stage} />
-                <span className="text-zinc-600 text-xs">Developed by ORM</span>
+                <span className="text-zinc-400 text-xs">Developed by ORM</span>
               </div>
               <h3 id={`${p.slug}-name`} className="font-bold text-zinc-100 text-2xl md:text-3xl mb-2">
                 {p.name}
@@ -145,17 +144,17 @@ export function PlatformsSection() {
 
               <div className="grid lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-8 lg:gap-12">
                 <div>
-                  <p className="text-zinc-500 text-xs font-medium tracking-widest uppercase mb-3">The problem</p>
+                  <p className="text-zinc-400 text-xs font-medium tracking-widest uppercase mb-3">The problem</p>
                   <p className="text-zinc-400 text-sm leading-relaxed">{p.problem}</p>
                 </div>
                 <div>
-                  <p className="text-zinc-500 text-xs font-medium tracking-widest uppercase mb-3">How it works</p>
+                  <p className="text-zinc-400 text-xs font-medium tracking-widest uppercase mb-3">How it works</p>
                   <ol className="grid sm:grid-cols-2 gap-px bg-zinc-800/60 rounded-lg overflow-hidden border border-zinc-800">
                     {p.howItWorks.map((s, i) => (
                       <li key={s.name} className="bg-zinc-950/60 p-4">
                         <span className="text-amber-400 text-xs font-semibold">{String(i + 1).padStart(2, "0")}</span>
                         <span className="block text-zinc-100 text-sm font-semibold mt-1">{s.name}</span>
-                        <span className="block text-zinc-500 text-xs leading-relaxed mt-1">{s.detail}</span>
+                        <span className="block text-zinc-400 text-xs leading-relaxed mt-1">{s.detail}</span>
                       </li>
                     ))}
                   </ol>
@@ -164,15 +163,15 @@ export function PlatformsSection() {
 
               <dl className="grid md:grid-cols-3 gap-6 mt-8 pt-6 border-t border-zinc-800">
                 <div>
-                  <dt className="text-zinc-500 text-xs font-medium tracking-widest uppercase mb-2">Why ORM</dt>
+                  <dt className="text-zinc-400 text-xs font-medium tracking-widest uppercase mb-2">Why ORM</dt>
                   <dd className="text-zinc-400 text-sm leading-relaxed">{p.whyOrm}</dd>
                 </div>
                 <div>
-                  <dt className="text-zinc-500 text-xs font-medium tracking-widest uppercase mb-2">What it is not</dt>
+                  <dt className="text-zinc-400 text-xs font-medium tracking-widest uppercase mb-2">What it is not</dt>
                   <dd className="text-zinc-400 text-sm leading-relaxed">{p.whatItIsNot}</dd>
                 </div>
                 <div>
-                  <dt className="text-zinc-500 text-xs font-medium tracking-widest uppercase mb-2">What&apos;s next</dt>
+                  <dt className="text-zinc-400 text-xs font-medium tracking-widest uppercase mb-2">What&apos;s next</dt>
                   <dd className="text-zinc-400 text-sm leading-relaxed">{p.next}</dd>
                 </div>
               </dl>
@@ -218,17 +217,17 @@ export function ProjectsSection() {
                   {para}
                 </p>
               ))}
-              <p className="text-zinc-500 text-xs font-medium tracking-widest uppercase mt-2 mb-3">Framework</p>
+              <p className="text-zinc-400 text-xs font-medium tracking-widest uppercase mt-2 mb-3">Framework</p>
               <ul className="space-y-3 mb-4">
                 {p.framework.map((s) => (
                   <li key={s.name} className="text-sm leading-relaxed">
                     <span className="text-zinc-100 font-semibold">{s.name}.</span>{" "}
-                    <span className="text-zinc-500">{s.detail}</span>
+                    <span className="text-zinc-400">{s.detail}</span>
                   </li>
                 ))}
               </ul>
               {p.principle && (
-                <p className="mt-auto text-zinc-500 text-xs leading-relaxed italic border-t border-zinc-800 pt-4">
+                <p className="mt-auto text-zinc-400 text-xs leading-relaxed italic border-t border-zinc-800 pt-4">
                   {p.principle}
                 </p>
               )}
@@ -236,7 +235,7 @@ export function ProjectsSection() {
           ))}
         </div>
 
-        <p className="text-zinc-600 text-xs leading-relaxed mt-8 max-w-2xl">
+        <p className="text-zinc-400 text-xs leading-relaxed mt-8 max-w-2xl">
           Projects are shown for discussion with qualified partners. Descriptions are not offers, forecasts or
           commitments.
         </p>

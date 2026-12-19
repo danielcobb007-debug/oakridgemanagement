@@ -90,10 +90,10 @@ export default function Home() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a
-                href="#platforms"
+                href="#workstreams"
                 className="inline-flex items-center justify-center gap-2 bg-amber-400 text-zinc-950 font-semibold px-8 py-4 rounded hover:bg-amber-300 transition-colors"
               >
-                Active Platforms
+                Affiliations &amp; Workstreams
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
@@ -200,8 +200,8 @@ export default function Home() {
               Coordinated Through ORM
             </h2>
             <p className="text-zinc-500 text-sm mt-4 max-w-xl leading-relaxed">
-              The following platforms and workstreams operate under or in affiliation with ORM. Each represents
-              a distinct strategic function within the broader operating architecture.
+              The following affiliations and ongoing workstreams operate under or in affiliation with ORM. Each
+              represents a distinct strategic function within the broader operating architecture.
             </p>
           </div>
 
