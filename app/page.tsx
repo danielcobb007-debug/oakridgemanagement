@@ -110,7 +110,7 @@ export default function Home() {
           {/* Descriptor tiles */}
           <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-px bg-zinc-800/50 rounded-xl overflow-hidden border border-zinc-800">
             {[
-              { label: "IP Origination & Stewardship", sub: "CEH™ methodology and standards governance infrastructure" },
+              { label: "IP Origination & Stewardship", sub: "Ergmark methodology and standards governance infrastructure" },
               { label: "Infrastructure Investment", sub: "Behind-the-meter compute and power asset deployment" },
               { label: "Capital Architecture", sub: "Principal-led HoldCo and entity structuring" },
               { label: "Strategic Platform Coordination", sub: "Affiliated workstreams and operating relationships" },
@@ -146,7 +146,7 @@ export default function Home() {
                 capital formation are converging.
               </p>
               <p className="text-zinc-400 leading-relaxed">
-                ORM is the originator and steward of the CEH™ methodology framework and maintains strategic
+                ORM is the originator and steward of the Ergmark methodology framework and maintains strategic
                 platform relationships with affiliated infrastructure and compute-related ventures, including
                 DG Energy &amp; Infrastructure. ORM does not operate as a public fund, registered investment
                 adviser, or open consulting platform.
@@ -162,7 +162,7 @@ export default function Home() {
                 {
                   icon: "📐",
                   title: "IP Origination",
-                  desc: "Originator and registered trademark holder of the CEH™ standard and associated standards governance and research infrastructure.",
+                  desc: "Originator and steward of the Ergmark standard and associated standards governance and research infrastructure.",
                 },
                 {
                   icon: "🔒",
@@ -206,7 +206,7 @@ export default function Home() {
           </div>
 
           <div className="grid md:grid-cols-2 gap-6">
-            {/* CEH Methodology Framework */}
+            {/* Ergmark Methodology Framework */}
             <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-8 hover:border-amber-400/20 transition-colors flex flex-col">
               <div className="flex items-start justify-between mb-6">
                 <span className="text-xs font-medium px-2.5 py-1 rounded-full bg-amber-400/10 text-amber-400">
@@ -214,7 +214,8 @@ export default function Home() {
                 </span>
                 <span className="text-zinc-600 text-xs">ORM Originated</span>
               </div>
-              <h3 className="font-bold text-zinc-100 text-xl mb-3">CEH™ Methodology Framework</h3>
+              <h3 className="font-bold text-zinc-100 text-xl mb-1">Ergmark Methodology Framework</h3>
+              <p className="text-zinc-400 text-xs mb-3">The compute energy intensity standard</p>
               <p className="text-zinc-400 text-sm leading-relaxed mb-4 flex-1">
                 A developing compute-energy measurement concept originated and stewarded by ORM, intended to
                 evaluate the relationship between compute output, energy consumption, infrastructure efficiency,
@@ -225,20 +226,9 @@ export default function Home() {
                 Subject to ongoing validation and methodology development. Not a certified public index or
                 externally adopted benchmark standard.
               </p>
-              <a
-                href="https://cehstandard.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-4 inline-flex items-center gap-1.5 text-amber-400 text-xs font-medium hover:text-amber-300 transition-colors"
-              >
-                cehstandard.com
-                <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                </svg>
-              </a>
             </div>
 
-            {/* CEH Infrastructure Index */}
+            {/* Ergmark Infrastructure Index */}
             <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-8 hover:border-amber-400/20 transition-colors flex flex-col">
               <div className="flex items-start justify-between mb-6">
                 <span className="text-xs font-medium px-2.5 py-1 rounded-full bg-blue-400/10 text-blue-400">
@@ -246,7 +236,7 @@ export default function Home() {
                 </span>
                 <span className="text-zinc-600 text-xs">ORM Governed</span>
               </div>
-              <h3 className="font-bold text-zinc-100 text-xl mb-3">CEH Infrastructure Index™</h3>
+              <h3 className="font-bold text-zinc-100 text-xl mb-3">Ergmark Infrastructure Index</h3>
               <p className="text-zinc-400 text-sm leading-relaxed mb-4 flex-1">
                 A research and publication platform for compute-energy infrastructure, benchmark concepts,
                 market structure analysis, and methodology development. Operates as an intelligence and
@@ -256,17 +246,6 @@ export default function Home() {
                 A research and editorial platform. Not a finalized exchange-traded index or certified
                 external benchmark standard.
               </p>
-              <a
-                href="https://cehinfrastructureindex.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-4 inline-flex items-center gap-1.5 text-blue-400 text-xs font-medium hover:text-blue-300 transition-colors"
-              >
-                cehinfrastructureindex.com
-                <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                </svg>
-              </a>
             </div>
 
             {/* DG Energy & Infrastructure */}
@@ -380,7 +359,6 @@ export default function Home() {
           </div>
           <p className="text-zinc-600 text-xs text-center leading-relaxed">
             © {new Date().getFullYear()} Oak Ridge Management, LLC. All rights reserved.
-            CEH™ and CEH Infrastructure Index™ are trademarks of Oak Ridge Management, LLC.
           </p>
         </div>
       </footer>
